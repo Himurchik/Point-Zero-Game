@@ -67,3 +67,15 @@
 19 лет · Героиня
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="../assets/characters/inna.webp" alt="Инна Брянцев, 20 лет" width="227">
+
+### Инна Брянцев
+
+20 лет · Героиня
+
+</div>
