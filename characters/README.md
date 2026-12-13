@@ -43,3 +43,15 @@
 20 лет · Героиня
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="../assets/characters/alina.webp" alt="Алина Брянцев, 20 лет" width="227">
+
+### Алина Брянцев
+
+20 лет · Героиня
+
+</div>
