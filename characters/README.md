@@ -1,0 +1,21 @@
+<div align="center">
+
+<img src="../assets/point-zero.svg" alt="Точка отсчёта — 00:01" width="600">
+
+# Персонажи
+
+[Об игре](../README.md) · [Новости](../NEWS.md) · [Вопросы и ответы](../FAQ.md)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="../assets/characters/artem-start.webp" alt="Артём Скроходов, 18 лет, зимний образ" width="255">
+
+### Артём Скроходов
+
+18 лет · Главный герой
+
+</div>
