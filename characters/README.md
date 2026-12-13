@@ -55,3 +55,15 @@
 20 лет · Героиня
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="../assets/characters/marina.webp" alt="Марина Штрех, 19 лет" width="227">
+
+### Марина Штрех
+
+19 лет · Героиня
+
+</div>
