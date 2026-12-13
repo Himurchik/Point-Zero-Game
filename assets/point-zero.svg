@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+<title id="title">Точка отсчёта</title><desc id="desc">Полночь, мистический цифровой сбой, 1 января 2016 года</desc>
+<defs><radialGradient id="bg"><stop stop-color="#29263e"/><stop offset="1" stop-color="#151320"/></radialGradient><pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#ada0cb" opacity=".055"/></pattern></defs>
+<rect width="1000" height="420" rx="18" fill="url(#bg)"/><rect width="1000" height="420" rx="18" fill="url(#scan)"/>
+<g fill="none" stroke="#8f87aa"><circle cx="500" cy="145" r="115" opacity=".21"/><circle cx="500" cy="145" r="105" opacity=".12"/><circle cx="500" cy="145" r="94" stroke-dasharray="2 8" opacity=".23"/><path d="M500 30v10M500 250v10M385 145h10M605 145h10" opacity=".45"/></g>
+<g text-anchor="middle" font-family="monospace" font-size="132" font-weight="bold" letter-spacing="-8"><text x="494" y="183" fill="#d85481" opacity=".76">00:00</text><text x="506" y="188" fill="#68c7ed" opacity=".72">00:00</text><text x="500" y="185" fill="#e9e4f4">00:00</text></g>
+<path d="M296 128H429M520 172H705M360 193H490" stroke="#151320" stroke-width="4"/><path d="M282 129h44m339 44h48" stroke="#68c7ed" opacity=".55"/>
+<text x="500" y="291" text-anchor="middle" font-family="Georgia,serif" font-size="55" letter-spacing="6" fill="#e9e4f4">ТОЧКА ОТСЧЁТА</text>
+<path d="M440 314h120" stroke="#8f87aa" opacity=".6"/>
+<text x="500" y="345" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="23" fill="#c6bad8">Сколько жизней нужно, чтобы прожить одну?</text>
+<text x="500" y="392" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="4" fill="#8f87aa">01.01.2016 · 00:00</text></svg>
