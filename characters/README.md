@@ -31,3 +31,15 @@
 20 лет · Героиня
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="../assets/characters/ekaterina.webp" alt="Екатерина Лебедева, 20 лет" width="227">
+
+### Екатерина Лебедева
+
+20 лет · Героиня
+
+</div>
